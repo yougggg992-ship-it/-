@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى حبيبي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+:root{
+  --navy:#101b35;
+  --pink:#f2a9c7;
+  --gold:#e8c78b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:'Cairo',sans-serif;color:#fff;
+  background:radial-gradient(circle at 10% 10%,#38233e,transparent 30%),
+  radial-gradient(circle at 90% 70%,#263b5d,transparent 35%),var(--navy);
+}
+button{font-family:inherit;cursor:pointer}
+.hidden{display:none!important}
+section{padding:55px 6%;max-width:1200px;margin:auto}
+h1,h2,h3{line-height:1.5}
+p{line-height:2}
+.gold{color:var(--gold)}
+.pink{color:var(--pink)}
+button{
+  border:0;border-radius:30px;padding:12px 25px;
+  background:linear-gradient(135deg,#f5c2d6,#d989ad);
+  color:#27172a;font-weight:900;font-size:15px;transition:.25s;
+}
+button:hover{transform:translateY(-3px);filter:brightness(1.08)}
+
+#gate{
+  min-height:100vh;display:grid;place-items:center;padding:20px;
+  background:linear-gradient(145deg,#0b1429,#263452,#241b37);
+}
+.gate-card{
+  width:min(430px,100%);text-align:center;padding:38px 25px;
+  border:1px solid #e8c78b66;border-radius:28px;
+  background:#ffffff0b;backdrop-filter:blur(15px);
+  box-shadow:0 20px 70px #0005;
+}
+.big-heart{font-size:55px;color:var(--pink)}
+.gate-card input{
+  display:block;width:100%;margin:20px 0;padding:15px;
+  border:1px solid #e8c78b88;border-radius:15px;
+  background:#101b35;color:white;text-align:center;
+  font-size:20px;letter-spacing:5px;outline:none;
+}
+#error{color:#ffb5c9;min-height:25px}
+
+header{
+  position:sticky;top:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:15px;padding:12px 6%;
+  background:#0c172cef;backdrop-filter:blur(12px);
+  border-bottom:1px solid #e8c78b44;
+}
+.logo{font-weight:900;color:var(--gold);font-size:20px}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:#f9dce8;text-decoration:none;font-size:13px}
+
+.hero{
+  min-height:520px;display:grid;place-items:center;text-align:center;
+  padding:75px 20px 45px;
+}
+.hero-inner{max-width:800px}
+.hero h1{font-size:clamp(35px,7vw,66px);margin:10px 0;color:var(--pink)}
+.hero p{font-size:18px;color:#e8e5ed}
+.eyebrow{color:var(--gold);letter-spacing:2px;font-weight:800}
+.music{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+.music small{color:#d8d3df}
+
+.middle-banner{
+  width:100%;overflow:hidden;margin:15px 0 35px;padding:18px 0;
+  background:linear-gradient(90deg,#172744,#63334f,#172744);
+  border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);
+  box-shadow:0 8px 25px #0004;white-space:nowrap;
+}
+.middle-banner span{
+  display:inline-block;padding-right:100%;color:#ffd0e2;
+  font-size:22px;font-weight:900;animation:bannerMove 12s linear infinite;
+}
+@keyframes bannerMove{
+  from{transform:translateX(0)}
+  to{transform:translateX(-100%)}
+}
+
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:30px;color:var(--gold);margin-bottom:5px}
+.section-title p{color:#d4d1dc;margin-top:0}
+.card{
+  background:linear-gradient(145deg,#ffffff12,#ffffff06);
+  border:1px solid #e8c78b40;border-radius:23px;
+  overflow:hidden;box-shadow:0 15px 35px #0002;
+}
+.letter{padding:30px;text-align:center;max-width:850px;margin:auto}
+.letter p{font-size:17px;color:#f2eaf0}
+
+.gallery{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;
+}
+.media-card{cursor:pointer;transition:.3s}
+.media-card:hover{transform:translateY(-6px)}
+.media-card img,.media-card video{
+  display:block;width:100%;height:230px;object-fit:cover;background:#202b40;
+}
+.media-card .caption{padding:15px;text-align:center}
+.media-card h3{color:var(--pink);margin:0 0 5px}
+.media-card p{color:#e5dce4;margin:0;font-size:14px}
+
+.flirt-box{max-width:750px;margin:auto;text-align:center;padding:35px 20px}
+#flirtText{font-size:clamp(23px,4vw,34px);color:var(--pink);font-weight:900;min-height:90px}
+
+.gift-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.gift-card img{width:100%;height:220px;object-fit:cover;display:block}
+.gift-card div{padding:17px;text-align:center}
+.gift-card h3{color:var(--gold);margin:0}
+.gift-card p{color:#e7dfe6;font-size:14px}
+
+.coupon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.ticket{
+  position:relative;display:flex;min-height:145px;overflow:hidden;
+  background:#fff5e9;color:#35263a;border-radius:14px;
+  box-shadow:0 10px 25px #0003;
+}
+.ticket:before,.ticket:after{
+  content:"";position:absolute;right:75px;width:20px;height:20px;
+  background:var(--navy);border-radius:50%;
+}
+.ticket:before{top:-10px}
+.ticket:after{bottom:-10px}
+.ticket-main{padding:20px;flex:1}
+.ticket-main strong{display:block;color:#9e456f;font-size:18px}
+.ticket-main p{font-size:13px;margin:5px 0}
+.ticket-side{
+  width:70px;background:linear-gradient(180deg,#e8c78b,#c99d58);
+  display:grid;place-items:center;color:#30243a;font-weight:900;writing-mode:vertical-rl;
+}
+.ticket-number{font-size:11px;color:#8d7580}
+
+.wheel-wrap{text-align:center}
+#wheel{
+  width:min(280px,75vw);height:min(280px,75vw);
+  border-radius:50%;margin:20px auto;border:8px solid var(--gold);
+  background:conic-gradient(#e9a9c4 0 25%,#f8e4d4 25% 50%,#d6b5d0 50% 75%,#f0c987 75% 100%);
+  display:grid;place-items:center;color:#39233b;font-weight:900;font-size:23px;
+  box-shadow:0 0 35px #0005;
+}
+.result{color:var(--gold);font-size:20px;font-weight:900;min-height:35px}
+.quiz-card{max-width:600px;margin:auto;padding:25px;text-align:center}
+#quizQuestion{color:var(--pink);font-size:20px}
+#quizAnswers{display:grid;gap:10px;margin-top:20px}
+#quizAnswers button{width:100%}
+
+.end-card{text-align:center;padding:40px 25px}
+.end-card h2{font-size:35px;color:var(--pink)}
+.end-card p{font-size:18px}
+footer{text-align:center;padding:25px;color:#bcb7c5;border-top:1px solid #e8c78b33}
+
+.overlay{
+  display:none;position:fixed;inset:0;z-index:30;
+  background:#050914ed;align-items:center;justify-content:center;padding:20px;
+}
+.overlay.show{display:flex}
+.lightbox-content{
+  max-width:850px;width:100%;max-height:90vh;overflow:auto;
+  text-align:center;background:#182641;border:1px solid #e8c78b77;
+  border-radius:20px;padding:15px;
+}
+.lightbox-content img,.lightbox-content video{
+  max-width:100%;max-height:55vh;object-fit:contain;border-radius:12px;
+}
+.lightbox-content p{color:#f6dce8}
+.close{float:left;background:#e8c78b;color:#251b2d;padding:7px 15px}
+
+@media(max-width:650px){
+  header{align-items:flex-start;flex-direction:column}
+  nav{gap:10px}
+  .hero{min-height:440px}
+  section{padding:42px 5%}
+}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <div class="gate-card">
+    <div class="big-heart">♥</div>
+    <div class="eyebrow">A LITTLE SURPRISE</div>
+    <h1 class="pink">في حاجة صغيرة ليكي يا توتي</h1>
+    <p>بس الأول دخلي اول يوم حبينا بعض عشان تشوفي المفاجأة ❤️</p>
+    <input id="password" type="password" placeholder="الرقم السري" maxlength="10">
+    <button onclick="unlock()">افتحي المفاجأة ❤️</button>
+    <div id="error"></div>
+  </div>
+</div>
+
+<div id="site" class="hidden">
+<header>
+  <div class="logo">♥إلى توتي</div>
+  <nav>
+    <a href="#letter">الرسالة</a>
+    <a href="#gallery">الصور</a>
+    <a href="#gifts">الهدايا</a>
+    <a href="#coupons">الكوبونات</a>
+    <a href="#ending">النهاية</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+    <h1>كل سنة وإنتي أجمل حكاية ❤️</h1>
+    <p>يتوتي عملت حاجه بسيطه يمكن تعبر عن جزء من حبي ليكي يبيبي</p>
+    <p class="gold">النهارده فرصة أقولك إن وجودك  معيا احسن حاجه ف حياتي.</p>
+    <div class="music">
+      <button onclick="toggleMusic()" id="musicBtn">▶ شغّلي الأغنية</button>
+      <small>لو الأغنية ما بدأتش لوحدها، اضغطي هنا.</small>
+    </div>
+  </div>
+</div>
+
+<audio id="song" src="2.mp3" loop preload="auto"></audio>
+
+<div class="middle-banner">
+  <span>اخلعي يا مزة 😂❤️ المفاجأة بدأت يا توتي ❤️😂 — يخربيت حلاوتك — إيه القمر ده كله؟</span>
+</div>
+
+<section id="letter">
+  <div class="section-title">
+    <h2>رسالة صغيرة ليكي</h2>
+    <p>اقريها براحتك، عشان كل كلمة فيها مقصودة</p>
+  </div>
+  <div class="card letter">
+    <p>يا توتي ❤️</p>
+    <p>يمكن الموقع ده مجرد شوية صور وكلام وألوان، بس أنا حبيت أعمل حاجة مختلفة تفضل معاكي وتفكرك إن في حد بيحبك وعايز يبسطك يا قمري.</p>
+    <p>وجودك ف حياتي يعتبر احسن حاجه حصتي يا بيبي ويمكن ربنا خلينا ف يوم من الايام نقابل بعض علشان في بنا تفاصيل كتير عايزين نحققها سوا يبيبي</p>
+    <p>مش لازم يكون في مناسبة كبيرة عشان أقولك إنك شخص مهم جدا ف حياتي ، بس بما إننا فقولت ولله يبيبي لعملك مفاجاه تتبسطي منها Valentine قلت أعملك مفاجأة تليق بيكي.</p>
+    <p class="pink">يخربيت حلاوتك يا توتي، إيه القمر ده كله؟ 😂❤️</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-title">
+    <h2>ركن الصور والفيديوهات</h2>
+    <p>اضغطي على أي صورة عشان تشوفيها بحجم أكبر وتقرئي رسالتها</p>
+  </div>
+  <div class="gallery" id="galleryGrid"></div>
+</section>
+
+<section>
+  <div class="section-title"><h2>كلمتين من القلب</h2></div>
+  <div class="card flirt-box">
+    <div id="flirtText">اجمل حاجه حصلتي ف حياتي ولله يبيبي 😂❤️</div>
+    <button onclick="nextFlirt()">هاتِ اللي بعدها ✨</button>
+  </div>
+</section>
+
+<section>
+  <div class="section-title"><h2>حاجات نفسي أقولها ليكي</h2></div>
+  <div class="card letter">
+    <p>أتمنى أيامك  ال جايه كلها تبقي معيا انا يبيبي وفي حضني.</p>
+    <p>أتمنى كل مرة تفتحي فيها الموقع ده تفتكري إنك تستاهلي كلام حلو واهتمام .</p>
+    <p>وأتمنى تفضلي دايمًا بنفس روحك الجميلة وخفة دمك اللي بتخلي كل حاجة  احسن بكثتير.</p>
+    <p class="gold">مش محتاج أقول كلام كبير... كفاية إنك  احسن حاجه حصلتي ❤️</p>
+  </div>
+</section>
+
+<section id="gifts">
+  <div class="section-title">
+    <h2>هدايا افتراضية مخصوص</h2>
+    <p>كان نفسي أحطهم قدامك بجد، لكن دول بداية المفاجأة ❤️</p>
+  </div>
+  <div class="gift-grid">
+    <div class="card gift-card">
+      <img src="media/ورد.jpg" alt="ورود">
+      <div><h3>بوكيه ورد ليكي 🌹</h3><p>ال ورد دا لي؟ هقولك وال ورد دا ليها معاني كتير اوووووووووي بتدل علي مدي حبنا</p></div>
+    </div>
+    <div class="card gift-card">
+      <img src="media/شكلتوا.jpg" alt="شوكولاتة">
+      <div><h3>شوكولاتة على ذوقك 🍫</h3><p>عشان اليوم الحلو لازم يكون فيه حاجة مسكرة شبهه.</p></div>
+    </div>
+    <div class="card gift-card">
+      <img src="media/هدايه.jpg" alt="هدية">
+      <div><h3>هدية صغيرة 🎁</h3><p>مش بقيمتها، لكن بفكرتها وبالشخص اللي اتعملت عشانه.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="coupons">
+  <div class="section-title">
+    <h2>كوبونات توتي الخاصة</h2>
+    <p>قسائم لطيفة للاستخدام وقت ما تحبي 😂❤️</p>
+  </div>
+  <div class="coupon-grid">
+    <div class="ticket"><div class="ticket-main"><strong>كوبون الحب 😂</strong><p>انتي حلوه اوووي يبيبي ولله بحبك  يا بت</p><span class="ticket-number">TUTI-001</span></div><div class="ticket-side">SPECIAL</div></div>
+    <div class="ticket"><div class="ticket-main"><strong>كوبون بدتيه حكايتنا ❤️</strong><p>اوله كنت داخل اتعرف بعدها بقينا اخوات وصحاب بعدها دبوت ف حبك دوببب</p><span class="ticket-number">TUTI-002</span></div><div class="ticket-side">FOR YOU</div></div>
+    <div class="ticket"><div class="ticket-main"><strong>كوبون معاكساه 🎁</strong><p>انتي قمر اوووي جامده اوي كل ما بشوفك بتهبل</p><span class="ticket-number">TUTI-003</span></div><div class="ticket-side">GIFT</div></div>
+    <div class="ticket"><div class="ticket-main"><strong>كوبون قله الادب ✨</strong><p>اول واحد ففتحتيها صخ؟ اموت انا فيكي ومتخلعي وفروض ادلع ها</p><span class="ticket-number">TUTI-004</span></div><div class="ticket-side">HAPPY DAY</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>عجلة المفاجآت</h2>
+    <p>نشوف العجلة هتختارلك إيه!</p>
+  </div>
+  <div class="card wheel-wrap" style="padding:25px">
+    <div id="wheel">♥ توتي ♥</div>
+    <button onclick="spinValentine()">لفّي العجلة 🎡</button>
+    <div class="result" id="wheelResult"></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>اختبار صغير لتوتي</h2>
+    <p>نشوف هتعرفي تجاوبِي ولا لأ 😂</p>
+  </div>
+  <div class="card quiz-card">
+    <div id="quizQuestion">مين صاحبة المفاجأة دي؟</div>
+    <div id="quizAnswers">
+      <button onclick="answerQuiz(0)">توتي طبعًا ❤️</button>
+      <button onclick="answerQuiz(1)">حد تاني</button>
+      <button onclick="answerQuiz(2)">مش عارفة 😂</button>
+    </div>
+    <div class="result" id="quizResult"></div>
+    <button id="nextQuiz" class="hidden" onclick="resetQuiz()">جربي تاني</button>
+  </div>
+</section>
+
+<section id="ending">
+  <div class="card end-card">
+    <div class="gold">THE END... OR MAYBE JUST THE BEGINNING</div>
+    <h2>كل سنة وإنتي طيبة يا توتي ❤️</h2>
+    <p>انا مش عارف اقول اي ولا اعمل اي بس دي بجد اقلحاجه تعبر عن حبي ليكي يا بيبي</p>
+    <p class="gold">من قلبي ليكي... ❤️</p>
+    <div style="font-size:40px">🌹 🎁 ❤️</div>
+  </div>
+</section>
+
+<footer>Made with love for Toti ❤️ | Valentine Surprise</footer>
+</div>
+
+<div class="overlay" id="lightbox" onclick="closeLightbox(event)">
+  <div class="lightbox-content">
+    <button class="close" onclick="hideLightbox()">إغلاق ✕</button>
+    <div id="lightboxMedia"></div>
+    <h3 class="pink" id="lightboxTitle"></h3>
+    <p id="lightboxText"></p>
+  </div>
+</div>
+
+<script>
+const passwordCorrect="9/1";
+
+function tryMusic(){
+  const song=document.getElementById("song");
+  const btn=document.getElementById("musicBtn");
+  song.volume=0.8;
+  song.play().then(()=>{
+    btn.textContent="⏸ إيقاف الأغنية";
+  }).catch(()=>{
+    btn.textContent="▶ شغّلي الأغنية";
+  });
+}
+
+function unlock(){
+  const entered=document.getElementById("password").value.trim();
+  if(entered===passwordCorrect){
+    document.getElementById("gate").classList.add("hidden");
+    document.getElementById("site").classList.remove("hidden");
+    tryMusic();
+  }else{
+    document.getElementById("error").textContent="الرقم مش صح، جربي تاني ❤️";
+  }
+}
+document.getElementById("password").addEventListener("keydown",e=>{
+  if(e.key==="Enter")unlock();
+});
+
+function toggleMusic(){
+  const song=document.getElementById("song");
+  if(song.paused)tryMusic();
+  else{
+    song.pause();
+    document.getElementById("musicBtn").textContent="▶ شغّلي الأغنية";
+  }
+}
+
+/* محاولة التشغيل التلقائي عند فتح الصفحة */
+window.addEventListener("load",()=>{
+  tryMusic();
+});
+
+/* محاولة ثانية بعد أول تفاعل إذا منع المتصفح التشغيل */
+document.addEventListener("click",()=>{
+  const song=document.getElementById("song");
+  if(song.paused && !document.getElementById("site").classList.contains("hidden")){
+    tryMusic();
+  }
+},{once:true});
+
+const photos=[
+["1.jpeg","أول صورة","طبعا صوره حلوه اوي لانك فيها يبيبي"],
+["2.jpeg","دي بتاعتك","إيه القمر ده؟ الصورة دي محتاجة إطار لوحدها 😂❤️"],
+["3.jpeg","قمري","متخلعي يبيبي"],
+["4.jpeg","ضحكه تحفه","أتمنى الابتسامة دي تفضل موجودة في كل أيامك."],
+["5.jpeg","احلي حاجه ف يومي ","جامده اوووي يبيبي."],
+["6.jpeg","متخلعييييي؟ ","اوووفف قمر اووووووي يخربيتك"],
+["7.jpeg","بحب اوي هبلنا ","أتمنى حياتك كلها تبقى مليانة لحظات شبه دي."],
+["8.jpeg"," ولله لتخلعي","يخربيت الحلاوة، هو في كده؟ 😂"],
+["9.jpeg","بوسه؟ ","كل صوره بتعبر عن كميه حبي ليكي."],
+["10.jpeg","كام مرا بوستك؟ ","الحاجات البسيطة ساعات بتكون أجمل حاجة."],
+["11.jpeg","احسن ايام ","النهارده اليوم معمول عشانك يا توتي."],
+["12.jpeg","بيبي ","إن شاء الله يكون قدامك ذكريات كتير حلوة."],
+["13.jpeg","جامده ","مش محتاجة مناسبة عشان تكوني مميزة."],
+["14.jpeg","آخر صورة","اخر صوره  بحبك اوووي ينن عيني"]
+];
+const videos=[
+["1.mp4","فاكره؟ ","في حد بلجامل دا اول مرا اشوفك بجد انتي جامده"],
+["2.mp4"," بحبكككككككك ","كلنا عارفين مين مزه دي دي روح عاطف."]
+];
+
+function makeGallery(){
+  const grid=document.getElementById("galleryGrid");
+  photos.forEach(item=>{
+    const card=document.createElement("div");
+    card.className="card media-card";
+    card.innerHTML=`<img src="media/${item[0]}" alt="${item[1]}" loading="lazy"><div class="caption"><h3>${item[1]}</h3><p>${item[2]}</p></div>`;
+    card.onclick=()=>openLightbox("image",item[0],item[1],item[2]);
+    grid.appendChild(card);
+  });
+  videos.forEach(item=>{
+    const card=document.createElement("div");
+    card.className="card media-card";
+    card.innerHTML=`<video src="media/${item[0]}" muted playsinline preload="metadata"></video><div class="caption"><h3>${item[1]}</h3><p>${item[2]}</p></div>`;
+    card.onclick=()=>openLightbox("video",item[0],item[1],item[2]);
+    grid.appendChild(card);
+  });
+}
+
+function openLightbox(type,file,title,message){
+  const holder=document.getElementById("lightboxMedia");
+  holder.innerHTML="";
+  let media;
+  if(type==="image"){
+    media=document.createElement("img");
+    media.src="media/"+file;
+  }else{
+    media=document.createElement("video");
+    media.src="media/"+file;
+    media.controls=true;
+    media.autoplay=true;
+    media.playsInline=true;
+  }
+  holder.appendChild(media);
+  document.getElementById("lightboxTitle").textContent=title;
+  document.getElementById("lightboxText").textContent=message;
+  document.getElementById("lightbox").classList.add("show");
+}
+function hideLightbox(){
+  const box=document.getElementById("lightbox");
+  const video=box.querySelector("video");
+  if(video)video.pause();
+  box.classList.remove("show");
+}
+function closeLightbox(event){
+  if(event.target.id==="lightbox")hideLightbox();
+}
+
+const flirts=[
+"إيه القمر ده كله يا توتي؟ 😂❤️",
+"يخربيت حلاوتك يا شيخة!",
+"هو انتي عارفة إنك مميزة ولا لسه؟",
+"يا توتي، الضحكة دي محتاجة تتسجل في التاريخ.",
+"كل ده جمال؟ طب ارحمي الناس شوية 😂",
+"ربنا يخليلك قلبك الجميل وروحك الحلوة.",
+"بجد وجودك بيخلي اليوم  اجمد.",
+"يا سلام على  حبيبي!"
+];
+let flirtIndex=0;
+function nextFlirt(){
+  flirtIndex=(flirtIndex+1)%flirts.length;
+  document.getElementById("flirtText").textContent=flirts[flirtIndex];
+}
+
+const prizes=[
+"كوبون ضحكة 😂","بوكيه ورد  🌹","جرعة كلام حلو ❤️",
+"مفاجأة جديدة 🎁","يوم مليان سعادة ✨","شوكولاتة  🍫"
+];
+function spinValentine(){
+  const result=document.getElementById("wheelResult");
+  const wheel=document.getElementById("wheel");
+  result.textContent="العجلة بتلف... 🎡";
+  wheel.animate(
+    [{transform:"rotate(0deg)"},{transform:"rotate(1080deg)"}],
+    {duration:1600,easing:"cubic-bezier(.15,.8,.2,1)"}
+  );
+  setTimeout(()=>{
+    result.textContent=prizes[Math.floor(Math.random()*prizes.length)];
+  },1600);
+}
+
+function answerQuiz(choice){
+  const result=document.getElementById("quizResult");
+  result.textContent=choice===0
+    ?"إجابة صح يا توتي! 😂❤️"
+    :"لأ طبعًا، المفاجأة معمولة عشانك إنتي!";
+  document.getElementById("nextQuiz").classList.remove("hidden");
+}
+function resetQuiz(){
+  document.getElementById("quizResult").textContent="";
+  document.getElementById("nextQuiz").classList.add("hidden");
+}
+
+makeGallery();
+</script>
+</body>
+</html>
